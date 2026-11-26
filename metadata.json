@@ -1,0 +1,10 @@
+{
+  "name": "AETHER — Personal Intelligence Observatory",
+  "description": "AETHER (Adaptive Exploration, Thinking, Human-computer Engagement and Research): a personal artificial intelligence environment with persistent RAG memory, identity, natural voice, and proactive daily guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
